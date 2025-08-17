@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showroom</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 font-sans text-gray-100">
+
+<!-- ✅ Top Navbar -->
+<nav class="bg-gray-800 shadow-lg fixed top-0 left-0 right-0 z-50 w-full 
+            p-3 flex justify-between items-center">
+  
+  <!-- Logo -->
+<div class="flex items-center">
+  <a href="index.html">
+    <img src="../images/showroom1.png" alt="Showroom Logo" 
+         class="h-20 md:h-16 w-auto object-contain">
+  </a>
+</div>
+
+
+  <!-- Nav Links (hidden on small, visible on md+) -->
+  <div class="hidden md:flex space-x-8 font-medium text-gray-300">
+    <a href="index.html" class="hover:text-red-500 transition-colors">Home</a>
+    <a href="#" class="hover:text-red-500 transition-colors">Listings</a>
+    <a href="#" class="hover:text-red-500 transition-colors">Subscription</a>
+    <a href="profile.html" class="hover:text-red-500 transition-colors">Profile</a>
+  </div>
+
+  <!-- Login Button -->
+  <button class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded-lg shadow-lg 
+                 transition-all transform hover:scale-105 text-sm md:text-base">
+    Login
+  </button>
+</nav>
+
+
+<!-- ✅ Bottom Nav (for small screens only) -->
+<nav class="bg-gray-900 shadow-md w-full p-3 flex justify-around items-center 
+            fixed bottom-0 left-0 right-0 z-50 md:hidden">
+  
+  <a href="index.html" class="flex flex-col items-center text-gray-300 hover:text-red-500">
+    <span>🏠</span>
+    <span class="text-xs">Home</span>
+  </a>
+
+  <a href="#" class="flex flex-col items-center text-gray-300 hover:text-red-500">
+    <span>🚘</span>
+    <span class="text-xs">Listings</span>
+  </a>
+
+  <a href="#" class="flex flex-col items-center text-gray-300 hover:text-red-500">
+    <span>💳</span>
+    <span class="text-xs">Subscription</span>
+  </a>
+
+  <a href="profile.html" class="flex flex-col items-center text-gray-300 hover:text-red-500">
+    <span>👤</span>
+    <span class="text-xs">Profile</span>
+  </a>
+</nav>
+
+</nav>
+
+
+  <!-- Main Content -->
+  <div class="max-w-7xl mx-auto p-6">
+  
+
+  <!-- Top 10 Premium Car Listings -->
+<h3 class="text-2xl font-bold text-yellow-500 mb-4">Premium Listings</h3>
+
+  <!-- Scrolling Container -->
+  <div class="overflow-hidden relative">
+    <div class="flex w-max animate-marquee space-x-6">
+
+      <!-- Original set of cards -->
+      <div class="bg-gray-900 rounded-2xl shadow-lg overflow-hidden relative w-72 flex-shrink-0">
+        <img src="../images/images.jpeg" alt="Ferrari 488 GTB" class="w-full h-36 object-cover">
+        <a href="dealer-ferrari.html">
+          <button class="absolute bottom-2 right-2 bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-xs px-2 py-1 rounded shadow-sm">
+            Buy Now
+          </button>
+        </a>
+        <div class="p-4">
+          <h4 class="text-lg font-semibold text-gray-100">2019 Ferrari 488 GTB</h4>
+          <p class="text-red-500 font-bold">$230,000</p>
+        </div>
+      </div>
+
+      <div class="bg-gray-900 rounded-2xl shadow-lg overflow-hidden relative w-72 flex-shrink-0">
+        <img src="../images/images.jpeg" alt="Range Rover Sport" class="w-full h-36 object-cover">
+        <a href="dealer-rangerover.html">
+          <button class="absolute bottom-2 right-2 bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-xs px-2 py-1 rounded shadow-sm">
+            Buy Now
+          </button>
+        </a>
+        <div class="p-4">
+          <h4 class="text-lg font-semibold text-gray-100">2021 Range Rover Sport</h4>
+          <p class="text-yellow-400 font-bold">$80,000</p>
+        </div>
+      </div>
+
+      <!-- Duplicate same set to make loop seamless -->
+      <div class="bg-gray-900 rounded-2xl shadow-lg overflow-hidden relative w-72 flex-shrink-0">
+        <img src="../images/images1.jpeg" alt="Ferrari 488 GTB" class="w-full h-36 object-cover">
+        <a href="dealer-ferrari.html">
+          <button class="absolute bottom-2 right-2 bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-xs px-2 py-1 rounded shadow-sm">
+            Buy Now
+          </button>
+        </a>
+        <div class="p-4">
+          <h4 class="text-lg font-semibold text-gray-100">2019 Ferrari 488 GTB</h4>
+          <p class="text-red-500 font-bold">$230,000</p>
+        </div>
+      </div>
+
+      <div class="bg-gray-900 rounded-2xl shadow-lg overflow-hidden relative w-72 flex-shrink-0">
+        <img src="../images/images.jpeg" alt="Range Rover Sport" class="w-full h-36 object-cover">
+        <a href="dealer-rangerover.html">
+          <button class="absolute bottom-2 right-2 bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-xs px-2 py-1 rounded shadow-sm">
+            Buy Now
+          </button>
+        </a>
+        <div class="p-4">
+          <h4 class="text-lg font-semibold text-gray-100">2021 Range Rover Sport</h4>
+          <p class="text-yellow-400 font-bold">$80,000</p>
+        </div>
+      </div>
+
+      <!-- You can add up to 10 cards in the set before duplicating -->
+
+    </div>
+  </div>
+</div>
+
+<!-- Search Section -->
+<div class="bg-gray-800 p-6 rounded-2xl shadow-lg mb-8">
+  <h3 class="text-2xl font-bold text-yellow-500 mb-4">Search Cars</h3>
+  <form id="searchForm" class="grid grid-cols-1 md:grid-cols-4 gap-4">
+    
+    <!-- Dealer Name -->
+    <input type="text" id="dealer" placeholder="Dealer Name" 
+           class="px-4 py-2 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:ring-2 focus:ring-red-500">
+
+    <!-- Car Type -->
+    <input type="text" id="carType" placeholder="Car Type (e.g. SUV, Sedan)" 
+           class="px-4 py-2 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:ring-2 focus:ring-red-500">
+
+    <!-- Location -->
+    <input type="text" id="location" placeholder="Location" 
+           class="px-4 py-2 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:ring-2 focus:ring-red-500">
+
+    <!-- Price -->
+    <input type="number" id="price" placeholder="Max Price" 
+           class="px-4 py-2 rounded-lg bg-gray-700 text-white placeholder-gray-400 focus:ring-2 focus:ring-red-500">
+
+  </form>
+
+  <!-- Search Button -->
+  <div class="flex justify-end mt-4">
+    <button onclick="searchCars()" 
+            class="flex items-center bg-red-600 hover:bg-red-700 text-white px-5 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+      <i class="fas fa-search mr-2"></i> Search
+    </button>
+  </div>
+</div>
+
+
+   <!-- Load Font Awesome for Icons -->
+<script src="https://kit.fontawesome.com/a2e0e6ad65.js" crossorigin="anonymous"></script>
+
+<!-- Car Listings -->
+<h2 class="text-3xl font-bold text-red-500 mb-6">Car Listings</h2>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-red-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="John's Auto Shop"
+       data-type="Supercar"
+       data-location="New York"
+       data-price="230000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images1.jpeg" 
+           alt="Ferrari 488 GTB"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2019 Ferrari 488 GTB</h3>
+      <p class="text-red-500 font-bold text-sm mb-3">$230,000</p>
+      
+      <!-- Contact Dealer Button -->
+      <a href="dealer-ferrari.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/1234567890" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/DealerUsername" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-yellow-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="Elite Motors"
+       data-type="SUV"
+       data-location="Los Angeles"
+       data-price="80000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images.jpeg"
+           alt="Range Rover Sport"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2021 Range Rover Sport</h3>
+      <p class="text-yellow-400 font-bold text-sm mb-3">$80,000</p>
+
+      <!-- Contact Dealer Button -->
+      <a href="dealer-rangerover.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/9876543210" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/EliteMotors" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-red-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="John's Auto Shop"
+       data-type="Supercar"
+       data-location="New York"
+       data-price="230000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images1.jpeg" 
+           alt="Ferrari 488 GTB"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2019 Ferrari 488 GTB</h3>
+      <p class="text-red-500 font-bold text-sm mb-3">$230,000</p>
+      
+      <!-- Contact Dealer Button -->
+      <a href="dealer-ferrari.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/1234567890" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/DealerUsername" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-yellow-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="Elite Motors"
+       data-type="SUV"
+       data-location="Los Angeles"
+       data-price="80000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images.jpeg"
+           alt="Range Rover Sport"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2021 Range Rover Sport</h3>
+      <p class="text-yellow-400 font-bold text-sm mb-3">$80,000</p>
+
+      <!-- Contact Dealer Button -->
+      <a href="dealer-rangerover.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/9876543210" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/EliteMotors" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-red-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="John's Auto Shop"
+       data-type="Supercar"
+       data-location="New York"
+       data-price="230000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images1.jpeg" 
+           alt="Ferrari 488 GTB"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2019 Ferrari 488 GTB</h3>
+      <p class="text-red-500 font-bold text-sm mb-3">$230,000</p>
+      
+      <!-- Contact Dealer Button -->
+      <a href="dealer-ferrari.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/1234567890" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/DealerUsername" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-yellow-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="Elite Motors"
+       data-type="SUV"
+       data-location="Los Angeles"
+       data-price="80000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images.jpeg"
+           alt="Range Rover Sport"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2021 Range Rover Sport</h3>
+      <p class="text-yellow-400 font-bold text-sm mb-3">$80,000</p>
+
+      <!-- Contact Dealer Button -->
+      <a href="dealer-rangerover.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/9876543210" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/EliteMotors" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-red-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="John's Auto Shop"
+       data-type="Supercar"
+       data-location="New York"
+       data-price="230000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images1.jpeg" 
+           alt="Ferrari 488 GTB"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2019 Ferrari 488 GTB</h3>
+      <p class="text-red-500 font-bold text-sm mb-3">$230,000</p>
+      
+      <!-- Contact Dealer Button -->
+      <a href="dealer-ferrari.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/1234567890" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/DealerUsername" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-yellow-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="Elite Motors"
+       data-type="SUV"
+       data-location="Los Angeles"
+       data-price="80000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images.jpeg"
+           alt="Range Rover Sport"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2021 Range Rover Sport</h3>
+      <p class="text-yellow-400 font-bold text-sm mb-3">$80,000</p>
+
+      <!-- Contact Dealer Button -->
+      <a href="dealer-rangerover.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/9876543210" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/EliteMotors" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+  
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-red-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="John's Auto Shop"
+       data-type="Supercar"
+       data-location="New York"
+       data-price="230000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images1.jpeg" 
+           alt="Ferrari 488 GTB"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2019 Ferrari 488 GTB</h3>
+      <p class="text-red-500 font-bold text-sm mb-3">$230,000</p>
+      
+      <!-- Contact Dealer Button -->
+      <a href="dealer-ferrari.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/1234567890" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/DealerUsername" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Car Card -->
+  <div class="car-card bg-gray-900 shadow-xl rounded-xl overflow-hidden relative 
+              hover:shadow-yellow-600/50 transition-transform transform hover:-translate-y-2"
+       data-dealer="Elite Motors"
+       data-type="SUV"
+       data-location="Los Angeles"
+       data-price="80000">
+
+    <!-- Image -->
+    <div class="relative">
+      <img src="../images/images.jpeg"
+           alt="Range Rover Sport"
+           class="w-full h-40 object-cover">
+      
+      <!-- Boost/Buy Now Button -->
+      <button class="absolute bottom-2 right-2 text-xs bg-red-600 hover:bg-red-700 
+                     text-white px-3 py-1 rounded-lg shadow-md transition-all">
+        Buy Now
+      </button>
+    </div>
+
+    <!-- Details -->
+    <div class="p-4">
+      <h3 class="text-lg font-semibold text-gray-100 truncate">2021 Range Rover Sport</h3>
+      <p class="text-yellow-400 font-bold text-sm mb-3">$80,000</p>
+
+      <!-- Contact Dealer Button -->
+      <a href="dealer-rangerover.html">
+        <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 text-sm px-3 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+          Contact Dealer
+        </button>
+      </a>
+
+      <!-- Social Icons -->
+      <div class="flex justify-center gap-4 mt-3">
+        <!-- WhatsApp -->
+        <a href="https://wa.me/9876543210" target="_blank" 
+           class="text-green-500 hover:text-green-600 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <!-- Telegram -->
+        <a href="https://t.me/EliteMotors" target="_blank" 
+           class="text-blue-400 hover:text-blue-500 text-xl transition-transform transform hover:scale-110">
+          <i class="fab fa-telegram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+    <!-- Boost Promotion Section -->
+    <div class="bg-gray-800 p-6 rounded-2xl shadow-lg mt-8">
+        <h3 class="text-2xl font-bold text-pink-500 mb-4">Boost Your Post</h3>
+        <p class="text-gray-300 mb-4">Highlight your listings and attract more buyers. Plans starting at <span class="font-semibold text-blue-600">$10</span>.</p>
+        <a href="promotion-boost.html">
+        <button class="bg-pink-500 hover:bg-pink-600 text-white px-5 py-2 rounded-lg shadow-md transform hover:scale-105 transition-all">
+            Boost Now
+        </button>
+        </a>
+    </div>
+
+<script>
+  // Boost toggle simulation
+  function boostCar(btn) {
+    btn.innerText = "On Air";
+    btn.classList.remove("bg-red-600", "hover:bg-red-700");
+    btn.classList.add("bg-green-600", "hover:bg-green-700");
+    btn.disabled = true;
+  }
+</script>
+
+
+</div>
+
+<script>
+  // Minimal boost toggle simulation
+  function boostCar(btn) {
+    btn.innerText = "On Air";
+    btn.classList.remove("bg-red-600", "hover:bg-red-700");
+    btn.classList.add("bg-green-600", "hover:bg-green-700");
+    btn.disabled = true;
+  }
+</script>
+
+
+    <!-- Subscription Plans -->
+<h2 class="text-3xl font-bold mt-12 mb-6 text-red-500 text-center">Subscription Plans</h2>
+<p class="text-gray-400 text-center max-w-2xl mx-auto mb-10">
+  Choose the plan that best fits your dealership needs. Unlock premium tools to boost your listings,
+  reach more buyers, and grow your showroom presence.
+</p>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+  
+  <!-- Basic Plan -->
+  <a href="subscription-basic.html">
+    <div class="bg-gray-800 shadow-2xl rounded-2xl p-6 text-center 
+                hover:shadow-red-600/50 transform hover:scale-105 
+                transition-all cursor-pointer border border-gray-700">
+      
+      <h3 class="text-2xl font-semibold text-red-500 mb-2">Basic Plan</h3>
+      <p class="text-gray-200 font-bold mb-2">$19/month</p>
+      <p class="text-gray-400 text-sm mb-6">Perfect for individual dealers getting started.</p>
+      
+      <ul class="text-gray-300 text-sm mb-6 space-y-2 text-left">
+        <li>✅ Post up to <b>5 listings</b></li>
+        <li>✅ Standard dealer profile</li>
+        <li>✅ Basic email support</li>
+      </ul>
+      
+      <button class="w-full bg-red-600 hover:bg-red-700 text-white px-4 py-2 
+                     rounded-lg shadow-md hover:scale-105 transform transition-all">
+        Subscribe
+      </button>
+    </div>
+  </a>
+
+  <!-- Pro Plan -->
+  <a href="subscription-pro.html">
+    <div class="bg-gradient-to-b from-gray-900 to-gray-800 shadow-2xl rounded-2xl p-6 text-center 
+                hover:shadow-yellow-600/50 transform hover:scale-105 transition-all cursor-pointer 
+                border border-yellow-500 relative overflow-hidden">
+      
+      <!-- Premium Badge -->
+      <span class="absolute top-3 right-3 bg-yellow-500 text-gray-900 text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+      
+      <h3 class="text-3xl font-bold text-yellow-400 mb-2">Pro Plan</h3>
+      <p class="text-gray-200 font-bold mb-2">$99/month</p>
+      <p class="text-gray-400 text-sm mb-6">Best for professional dealerships that want to maximize visibility & sales.</p>
+      
+      <ul class="text-gray-300 text-sm mb-6 space-y-2 text-left">
+        <li>🚀 Boost up to <b>50 premium listings</b></li>
+        <li>🌟 Featured placement on homepage</li>
+        <li>📊 Advanced analytics dashboard</li>
+        <li>🎯 Dealer branding & promotions</li>
+        <li>💬 Priority customer support</li>
+      </ul>
+      
+      <button class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-4 py-2 
+                     rounded-lg shadow-md font-semibold hover:scale-105 transform transition-all">
+        Subscribe
+      </button>
+    </div>
+  </a>
+  
+</div>
+
+
+    
+  <script>
+  // Boost toggle simulation
+  function boostCar(btn) {
+    btn.innerText = "On Air";
+    btn.classList.remove("bg-red-600", "hover:bg-red-700");
+    btn.classList.add("bg-green-600", "hover:bg-green-700");
+    btn.disabled = true;
+  }
+</script>
+<script>
+  // Basic search filter simulation
+  function searchCars() {
+    const dealer = document.getElementById('dealer').value.toLowerCase();
+    const carType = document.getElementById('carType').value.toLowerCase();
+    const location = document.getElementById('location').value.toLowerCase();
+    const price = document.getElementById('price').value;
+
+    // Example: filter cards dynamically
+    const cards = document.querySelectorAll('.car-card');
+    cards.forEach(card => {
+      const dealerName = card.getAttribute('data-dealer').toLowerCase();
+      const type = card.getAttribute('data-type').toLowerCase();
+      const loc = card.getAttribute('data-location').toLowerCase();
+      const carPrice = parseInt(card.getAttribute('data-price'));
+
+      if (
+        (dealer && !dealerName.includes(dealer)) ||
+        (carType && !type.includes(carType)) ||
+        (location && !loc.includes(location)) ||
+        (price && carPrice > price)
+      ) {
+        card.style.display = "none";
+      } else {
+        card.style.display = "block";
+      }
+    });
+  }
+</script>
+
+
+
+  <!-- Footer -->
+  <footer class="text-center text-gray-400 text-sm py-6 mt-12 border-t border-gray-700">
+    © 2023 CacheTech. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
